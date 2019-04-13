@@ -36,7 +36,7 @@ custom_mark10
     execute -> compare;
   }
 )
-'/>
+
 
 ![Alt text](https://g.gravizo.com/source/svg/thiisthemark?https%3A%2F%2Fgithub.com%2FXiaowenHu96%2Fsouffle%2Fwiki%2FHome.md)
 ![Alt text](http://www.gravizo.com/img/1x1.png#
