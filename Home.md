@@ -5,8 +5,7 @@ gravizo
 
 How to include graphviz graphs in github README.md
 
-
-![Alt text](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fgithub.com%2FXiaowenHu96%2Fsouffle%2Fwiki%2FHome.md)
+![Alt text](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fgithub.com%2FXiaowenHu96%2Fsouffle%2Fwiki%2FHome)
 
 <details> 
 <summary></summary>
